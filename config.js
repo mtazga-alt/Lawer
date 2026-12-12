@@ -2,8 +2,8 @@
 // عدّل السطرين الأولين فقط ببيانات مشروعك في Supabase:
 //   Supabase > Project Settings > API (أو Data API)
 window.APP_CONFIG = {
-  SUPABASE_URL: 'https://YOUR-PROJECT.supabase.co',
-  SUPABASE_ANON_KEY: 'YOUR-ANON-OR-PUBLISHABLE-KEY',
+  SUPABASE_URL: 'https://ktpikwdaaobgiwgggpyh.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_jFFtOF5IDRIe-WQb2lkeaQ_yX5Zv4ny',
 
   // اسم مخزن الملفات (لا تغيّره إلا لو غيّرته في Supabase)
   STORAGE_BUCKET: 'files',
